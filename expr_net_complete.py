@@ -12,7 +12,7 @@ from gene expression data. This model integrates:
 Dataset: Gene Expression Cancer RNA-Seq (TCGA Pan-Cancer)
 - 801 samples, 20,531 genes, 5 cancer types (BRCA, KIRC, COAD, LUAD, PRAD)
 
-Author: Implementation based on EXPR-NET paper
+Author: Dr.Manal othman
 """
 
 import os
